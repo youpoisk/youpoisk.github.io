@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /web/
+Disallow: /ap
+Disallow: /web/ap
+Sitemap: https://youpoisk.github.io/web/sitemap.xml
